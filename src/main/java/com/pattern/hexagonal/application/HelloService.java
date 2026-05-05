@@ -1,9 +1,8 @@
 package com.pattern.hexagonal.application;
 
-import org.springframework.stereotype.Service;
-
 import com.pattern.hexagonal.domain.HelloMessage;
 import com.pattern.hexagonal.port.in.HelloUseCase;
+import org.springframework.stereotype.Service;
 
 @Service
 public class HelloService implements HelloUseCase {

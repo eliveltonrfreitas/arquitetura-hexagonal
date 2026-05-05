@@ -1,11 +1,10 @@
 package com.pattern.hexagonal.adapters.controller;
 
+import com.pattern.hexagonal.domain.HelloMessage;
+import com.pattern.hexagonal.port.in.HelloUseCase;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
-
-import com.pattern.hexagonal.domain.HelloMessage;
-import com.pattern.hexagonal.port.in.HelloUseCase;
 
 @RestController
 public class HelloController {
@@ -21,5 +20,3 @@ public class HelloController {
         return helloUseCase.sayHello(name);
     }
 }
-
-
